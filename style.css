@@ -1,0 +1,61 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    align-items: center;
+    background-color: #e7e0d1;
+    font-family: "Bebas Neue";
+    background-image: url(background.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container {
+    width: 50%;
+    margin: auto;
+    padding: 20px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+input, button {
+    padding: 10px;
+    margin: 10px 0;
+    width: 90%;
+    border-radius: 25px;
+    border-color: hotpink;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    background-color: #e8e6ff;
+}
+button:hover {background-color: #a1bcca;}
+#output {
+    border-radius: 11px;
+    background-color: #a8ece6;
+    border: #7aa9a5 solid 3px;
+    font-family: "Bebas Neue";
+}
+
+h1 {
+    color: #ffffff;
+}
+
+button {
+    margin-top: 10px;
+    width: 48%;
+    margin-right: 2%;
+    background-color: rgb(207, 232, 255);
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+}
+
+#helpBox {
+    display: none;
+    background: #9feac8;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 18px;
+    border: #7aa9a5 5px solid;
+    font-size: x-large;
+    font-weight: 300;
+}
